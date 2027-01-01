@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#6b1f3f">
+    <title>نزاهة | لوحة التحكم</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body class="app-body">
+    <div class="app-layout">
+        <aside class="sidebar" id="sidebar">
+            <div class="side-brand">
+                <div class="brand-mark small">N</div>
+                <div><strong>نزاهة</strong><small>للتدريب والاستشارات</small></div>
+            </div>
+            <div class="side-user">
+                <div class="avatar" id="userAvatar">م</div>
+                <div><strong id="sideUserName">المستخدم</strong><small id="sideUserRole">مدير النظام</small></div>
+            </div>
+            <nav class="nav-menu" aria-label="القائمة الرئيسية">
+                <button class="nav-link active" data-page="home"><span>⌂</span> الصفحة الرئيسية</button>
+                <button class="nav-link" data-page="students"><span>♟</span> إدارة الطلاب</button>
+                <button class="nav-link" data-page="employees"><span>♙</span> إدارة الموظفين</button>
+                <button class="nav-link" data-page="departments"><span>▦</span> إدارة الأقسام</button>
+                <button class="nav-link" data-page="courses"><span>▤</span> إدارة الدورات</button>
+                <button class="nav-link" data-page="accounts"><span>▣</span> إدارة الحسابات</button>
+                <button class="nav-link admin-only" data-page="users"><span>⚙</span> المستخدمون والصلاحيات</button>
+                <button class="nav-link" data-page="backup"><span>⇅</span> النسخ الاحتياطي</button>
+            </nav>
+            <div class="sidebar-bottom"><button class="nav-link logout" id="logoutBtn"><span>⇥</span> تسجيل الخروج</button></div>
+        </aside>
+
+        <main class="main-area">
+            <header class="topbar">
+                <button class="menu-toggle" id="menuToggle" aria-label="فتح القائمة">☰</button>
+                <div><span class="eyebrow">نظام الإدارة المتكامل</span>
+                    <h1 id="pageTitle">الصفحة الرئيسية</h1>
+                </div>
+                <div class="topbar-meta"><span class="date-pill" id="liveDate"></span>
+                    <div class="top-user">
+                        <div class="avatar">N</div><span id="topUserName">المدير</span></div>
+                </div>
+            </header>
+            <div class="content" id="content">
+                <section class="welcome-panel">
+                    <div><span class="eyebrow light">مرحباً بك في نضام نزاهة</span>
+                        <h2>إدارة أكثر سهولة وتنظيماً</h2>
+                        <p>تابع الطلاب والموظفين والدورات والأقسام من لوحة واحدة.</p>
+                    </div>
+                    <div class="welcome-emblem">N</div>
+                </section>
+                <section class="stats-grid" id="statsGrid"></section>
+                <section class="panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>الوصول السريع</h3>
+                            <p>اختر القسم الذي تريد العمل عليه</p>
+                        </div>
+                    </div>
+                    <div class="quick-grid">
+                        <button class="quick-card" data-page="students"><span class="quick-icon">♟</span><strong>إدارة الطلاب</strong><small>تسجيل بيانات الطلاب</small></button>
+                        <button class="quick-card" data-page="employees"><span class="quick-icon">♙</span><strong>إدارة الموظفين</strong><small>بيانات فريق العمل</small></button>
+                        <button class="quick-card" data-page="departments"><span class="quick-icon">▦</span><strong>إدارة الأقسام</strong><small>تنظيم الأقسام</small></button>
+                        <button class="quick-card" data-page="courses"><span class="quick-icon">▤</span><strong>إدارة الدورات</strong><small>الدورات التدريبية</small></button>
+                        <button class="quick-card" data-page="accounts"><span class="quick-icon">▣</span><strong>إدارة الحسابات</strong><small>الرسوم والمستحقات</small></button>
+                    </div>
+                </section>
+                <section class="panel">
+                    <div class="panel-heading">
+                        <div>
+                            <h3>آخر السجلات</h3>
+                            <p>آخر البيانات المضافة إلى النظام</p>
+                        </div>
+                    </div>
+                    <div id="recentRecords"></div>
+                </section>
+            </div>
+            <footer class="app-footer">نزاهة للتدريب والاستشارات <span>•</span> نسخة محلية</footer>
+        </main>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+    <script src="js/app.js"></script>
+</body>
+
+</html>
